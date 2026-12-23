@@ -16,6 +16,8 @@ header{background:var(--ink);color:var(--canvas);border-bottom:1px solid #3b5450
 .hero-art{margin:0;width:100%;max-width:472px;justify-self:end}.hero-art svg{display:block;width:100%;height:auto}.hero-art figcaption{margin-top:12px;color:#c0d5ca;font-size:.91rem}
 .section{padding:74px 0;border-bottom:1px solid var(--line)}.eyebrow{color:#315f48}.split{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,6vw,90px)}.muted{color:var(--muted)}.lead{font-size:1.13rem;max-width:37em}.feature{background:var(--mint);border:1px solid #a9c8b4;border-radius:10px;padding:clamp(22px,4vw,40px);position:relative}.feature .tag{color:#325f49}.feature p{max-width:41ch}.feature .button{font-size:.95rem}.topics{background:var(--wash)}.study{border-top:1px solid #a9bbb0;padding:1.2rem 0}.study+.study{margin-top:3px}.study h3{font-size:1.38rem;margin-bottom:.35em}.study p{margin-bottom:0}.human-note{max-width:33em}.contact{padding:60px 0}.contact .actions{margin-top:12px}footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}.foot{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}.skip{position:absolute;left:12px;top:-100px;background:white;padding:10px;z-index:2}.skip:focus{top:12px}
 @media(max-width:780px){.wrap{width:calc(100% - 38px)}.hero-grid,.split{grid-template-columns:1fr}.hero-grid{min-height:auto;padding:48px 0;gap:27px}.hero-art{justify-self:start;max-width:420px}.section{padding:49px 0}h1{font-size:clamp(3.4rem,13vw,5.4rem)}.top{min-height:0;padding:15px 0;flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.project-features{padding-left:1.25em;margin:0 0 1.25em}.project-features li+li{margin-top:.5em}.project-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:1.5em 0 1em}.project-stats div{display:flex;flex-direction:column-reverse;justify-content:flex-end;background:rgba(255,255,255,.55);border:1px solid #a9c8b4;border-radius:6px;padding:12px}.project-stats dd{margin:0;font-weight:800;font-size:clamp(1.2rem,2.6vw,1.65rem);line-height:1.2;letter-spacing:-.035em}.project-stats dt{font-size:.78rem;color:var(--muted);line-height:1.35;margin-top:5px}.feature .benchmark-note{font-size:.82rem;color:var(--muted);max-width:none}.project-motto{font-weight:750;font-style:italic;color:#315f48}
 </style>
 </head>
 <body id="top">
@@ -70,7 +72,29 @@ header{background:var(--ink);color:var(--canvas);border-bottom:1px solid #3b5450
 <!-- EDIT: CYBERSECURITY PROJECTS -->
 <section id="cybersecurity" class="section"><div class="wrap split">
 <div><p class="tag eyebrow">What I’m building</p><h2>Cybersecurity</h2><p class="lead muted">I’m interested in security tools that make it clear what was observed, what was inferred, and what still needs to be verified.</p></div>
-<article class="feature"><p class="tag">Featured project · Open source</p><h3>VERRAL</h3><p><strong>Verifiable Evidence Review, Reporting and Audit Logs.</strong></p><p>A locally hosted tool for reviewing network evidence, comparing it with saved assessments, and keeping a record of how findings were reached.</p><div class="actions"><a class="button" href="https://github.com/CarmelPeanut/VERRAL">View VERRAL on GitHub</a><a href="https://github.com/CarmelPeanut/VERRAL/releases">Release notes</a></div></article>
+<article class="feature">
+<p class="tag">Featured project · Open source · v1.1.2</p>
+<h3>VERRAL</h3>
+<p><strong>Verifiable Evidence Review, Reporting and Audit Logs.</strong></p>
+<p>VERRAL began as a philosophical question about how artificial intelligence can exercise judgment while remaining accountable to evidence. Today, it is a locally hosted, AI-assisted Purple Team investigation framework that brings security assessment review, network analysis, evidence correlation, and guided learning into one desktop application.</p>
+<p><strong>Current release: Enhanced Blue Team Investigation</strong><br><small>Released December 22, 2026 (Pacific time)</small></p>
+<ul class="project-features">
+<li>Integrated packet explorer with filtering, search, and traffic statistics.</li>
+<li>Local AI tutor and guided investigation workflows that help users interpret findings.</li>
+<li>Evidence export with SHA-256 integrity checks and handoff to Purple Team correlation.</li>
+<li>Team-specific settings, auditable reports, and preservation of original evidence.</li>
+</ul>
+<dl class="project-stats" aria-label="Latest release validation and performance">
+<div><dt>Regression tests passed</dt><dd>1,714</dd></div>
+<div><dt>5,000 packets analyzed</dt><dd>0.444 s</dd></div>
+<div><dt>Average throughput</dt><dd>11,369/s</dd></div>
+<div><dt>Public releases</dt><dd>4</dd></div>
+</dl>
+<p class="benchmark-note">Performance figures are from nine offline tests with synthetic DNS traffic in a four-logical-CPU Linux virtual machine; GUI and AI inference time are excluded. <a href="https://github.com/CarmelPeanut/VERRAL/releases/tag/v1.1.2">See release notes.</a></p>
+<p><strong>Next steps:</strong> More flexible investigation environments, improved AI responsiveness, broader defensive intelligence, and stronger evidence correlation.</p>
+<p class="project-motto">Automate. Investigate. Educate.</p>
+<div class="actions"><a class="button" href="https://github.com/CarmelPeanut/VERRAL">View VERRAL on GitHub</a><a href="https://github.com/CarmelPeanut/VERRAL/releases/latest">Latest release</a></div>
+</article>
 </div></section>
 <!-- EDIT: PUBLIC LINKS -->
 <section id="connect" class="contact"><div class="wrap split"><div><p class="tag eyebrow">Elsewhere</p><h2>Connect</h2></div><div><p class="lead muted">Follow my projects on GitHub or connect with me on LinkedIn.</p><div class="actions"><a class="button" href="https://github.com/CarmelPeanut">GitHub profile</a><a class="button" href="https://www.linkedin.com/in/chris-connell-9b5b14457/">LinkedIn profile</a></div></div></div></section>
